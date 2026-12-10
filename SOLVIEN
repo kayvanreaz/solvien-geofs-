@@ -1,0 +1,22 @@
+{
+  "name": "SOLVIEN",
+  "color": "#ffffff",
+  "bgcolor": "#8B0000",
+  "aircrafts": {
+    "240": {
+      "name": "Boeing 777-300ER",
+      "liveries": [
+        {
+          "name": "SOLVIEN Flagship",
+          "texture": [
+            "https://githubusercontent.com"
+          ],
+          "credits": "Solvien"
+        }
+      ],
+      "labels": [
+        "Texture"
+      ]
+    }
+  }
+}
